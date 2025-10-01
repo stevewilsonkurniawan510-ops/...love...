@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pesan Untukmu</title>
+  <style>
+    body { 
+      background: linear-gradient(to right, pink, lightyellow);
+      font-family: 'Segoe UI', Arial, sans-serif; 
+      text-align: center; 
+      padding: 50px; 
+      overflow: hidden;
+    }
+    .card {
+      background: white; 
+      padding: 30px; 
+      border-radius: 20px; 
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      display: inline-block;
+      max-width: 600px;
+      animation: fadeIn 2s ease-in-out;
+      position: relative;
+      z-index: 2;
+    }
+    h1 { color: red; animation: fadeInText 3s ease-in-out; }
+    p { font-size: 18px; animation: fadeInText 4s ease-in-out; }
+
+    /* Animasi teks */
+    @keyframes fadeInText {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Hati jatuh */
+    .heart {
+      position: absolute;
+      color: red;
+      font-size: 20px;
+      animation: fall 5s linear infinite;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hati jatuh -->
+  <div class="heart" style="left:10%;">❤️</div>
+  <div class="heart" style="left:30%; animation-delay:1s;">🫀</div>
+  <div class="heart" style="left:50%; animation-delay:2s;">❤️</div>
+  <div class="heart" style="left:70%; animation-delay:3s;">💖</div>
+  <div class="heart" style="left:90%; animation-delay:4s;">💕</div>
+
+  <div class="card">
+    <h1>Sayang ❤️</h1>
+    <p>Sayang, aku minta maaf atas perbedaan pendapat yang sempat membuat kita tidak nyaman. Aku tahu mungkin aku terlalu keras dengan pandanganku, padahal yang terpenting adalah bagaimana kita saling memahami dan menjaga hati satu sama lain. Aku tidak ingin hal kecil membuat kita jauh, karena kamu adalah orang yang sangat berarti untukku.</p>
+    <p>Aku ingin kamu tahu kalau aku akan selalu berusaha menjadi yang terbaik untukmu. Aku sadar aku masih banyak kekurangan, tapi aku mau belajar dan berubah supaya bisa membuatmu lebih bahagia. Kamu adalah motivasi terbesarku untuk terus berkembang dan menjadi versi terbaik dari diriku sendiri.</p>
+    <p>Yang pasti, aku akan selalu ada buatmu. Dalam suka maupun duka, aku ingin jadi orang pertama yang mendukung dan menemanimu. Perbedaan pendapat boleh saja ada, tapi cintaku padamu tetap sama, bahkan semakin kuat. Aku sayang kamu, dan aku tidak ingin kehilangan kamu, i love you ❤️ ~ steve.</p>
+  </div>
+</body>
+</html>
